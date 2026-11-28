@@ -23,21 +23,17 @@ sudo nano /etc/security/limits.conf
 reboot
 
 
+**Non Arch (SOLUTION B)**
 
-
-Non Arch (SOLUTION B)
-
-Edit the systemd user configuration file:
+\# Edit the systemd user configuration file:
+\
 sudo nano /etc/systemd/user.conf
 
-Under [Manager] override the default limits:
+\# Under [Manager] override the default limits:
+\
 DefaultLimitMEMLOCK=unlimited
 DefaultLimitRTPRIO=98
 
-Save file (Ctrl + x, y, Enter) and reboot
+\# Save file (Ctrl + x, y, Enter) and reboot
+\
 reboot
-
-
-
-
-
