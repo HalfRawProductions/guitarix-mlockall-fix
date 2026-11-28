@@ -3,15 +3,15 @@ _Problem_
 <img width="470" height="173" alt="mlockall_error_message" src="https://github.com/user-attachments/assets/cc6a7df7-f28b-4cd1-9338-75737bed4d31" />
 
 
-Solution - solution A for CachyOS, B for Non Arch
+**Solution - solution A for CachyOS, B for Non Arch**
 
 
-CachyOS (SOLUTION A)
+**CachyOS (SOLUTION A)**
 
-Add user to audio group
+## Add user to audio group
 sudo usermod -a -G audio $USER
 
-Locate file where change is needed
+## Locate file where change is needed
 sudo nano /etc/security/limits.conf
 
 Add these two lines at the ond of the file
