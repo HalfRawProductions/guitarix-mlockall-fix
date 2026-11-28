@@ -10,7 +10,7 @@ _Problem_
 \# Add user to audio group
 
 sudo usermod -a -G audio $USER
-
+\
 \# Locate file where change is needed
 
 sudo nano /etc/security/limits.conf
