@@ -8,7 +8,7 @@ _Problem_
 
 **CachyOS (SOLUTION A)**
 
-\# Add user to audio group
+\# Add user to audio group \n
 sudo usermod -a -G audio $USER
 
 ## Locate file where change is needed
