@@ -16,6 +16,7 @@ sudo nano /etc/security/limits.conf
 \# Add these two lines at the end of the file
 \
 @audio   -  rtprio   95
+\
 @audio   -  memlock  unlimited
 
 \# Save (Ctrl + x, y, Enter) and reboot
