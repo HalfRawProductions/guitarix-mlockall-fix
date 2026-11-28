@@ -7,7 +7,7 @@
 
 
 # CachyOS (SOLUTION A)
--------------------------------------------------------------
+
 # Add user to audio group
 sudo usermod -a -G audio $USER
 
@@ -25,7 +25,7 @@ reboot
 
 
 # Non Arch (SOLUTION B)
---------------------------------------------------------------
+
 # Edit the systemd user configuration file:
 sudo nano /etc/systemd/user.conf
 
