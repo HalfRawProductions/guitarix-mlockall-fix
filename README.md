@@ -5,7 +5,6 @@ _Problem_
 
 **Solution - solution A for CachyOS, B for Non Arch**
 
-
 **CachyOS (SOLUTION A)**
 
 Add user to audio group
