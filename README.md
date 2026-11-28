@@ -33,6 +33,7 @@ sudo nano /etc/systemd/user.conf
 \# Under [Manager] override the default limits:
 \
 DefaultLimitMEMLOCK=unlimited
+\
 DefaultLimitRTPRIO=98
 
 \# Save file (Ctrl + x, y, Enter) and reboot
