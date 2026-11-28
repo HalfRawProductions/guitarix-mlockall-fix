@@ -2,7 +2,7 @@ _Problem_
 
 <img width="470" height="173" alt="mlockall_error_message" src="https://github.com/user-attachments/assets/cc6a7df7-f28b-4cd1-9338-75737bed4d31" />
 
-
+\
 **Solution - solution A for CachyOS, B for Non Arch**
 
 **CachyOS (SOLUTION A)**
